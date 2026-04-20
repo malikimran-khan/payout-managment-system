@@ -1,0 +1,155 @@
+@keyframes slideInFromBottom {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.mainn {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  animation: fadeIn 0.8s ease-out;
+}
+
+.mainn > div {
+  animation: slideInFromBottom 0.8s ease-out;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(230, 230, 238, 0.37);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.mainn > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.5);
+}
+
+.mainn h2 {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(96, 165, 250, 0.5);
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.mainn h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #60a5fa, transparent);
+  border-radius: 3px;
+}
+
+ 
+.mainn form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;  
+}
+
+.mainn input {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  width: 85%;
+  margin: 0 auto;  
+  padding: 0.65rem 1rem;  
+  border-radius: 1.4rem;  
+  transition: all 0.3s;
+}
+
+
+.mainn input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.mainn input:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.3);
+  outline: none;
+}
+
+.mainn button {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  width:  60%;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.mainn button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+  border-radius: 1.4rem;
+}
+
+.mainn button::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.1);
+  transform: rotate(45deg);
+  transition: all 0.5s;
+}
+
+.mainn button:hover::after {
+  left: 100%;
+}
+
+.mainn a {
+  color: #93c5fd;
+  position: relative;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.mainn a:hover {
+  color: #bfdbfe;
+}
+
+.mainn a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #bfdbfe;
+  transition: width 0.3s;
+}
+
+.mainn a:hover::after {
+  width: 100%;
+}
+
+.mainn .text-green-600 {
+  color: #34d399;
+  text-shadow: 0 0 8px rgba(52, 211, 153, 0.3);
+}
+
+.mainn .text-red-600 {
+  color: #f87171;
+  text-shadow: 0 0 8px rgba(248, 113, 113, 0.3);
+}
